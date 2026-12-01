@@ -1,0 +1,10 @@
+site_name: Lietuvos vardadienių duomenys
+site_description: Atvirųjų duomenų rinkinio „Lietuvos vardadienių kalendorius“ (CSV, JSON) dokumentacija
+theme:
+  name: readthedocs
+  locale: en
+nav:
+  - Pradžia: index.md
+  - Failai ir laukai: formatas.md
+  - Naudojimo pavyzdžiai: pavyzdziai.md
+  - Vardadieniai pagal mėnesį: menesiai.md
